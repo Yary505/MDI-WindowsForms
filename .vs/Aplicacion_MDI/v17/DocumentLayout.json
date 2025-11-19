@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProgramacionVisual\\ALICACION MDI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\ver_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\ver_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\graficos_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\graficos_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\graficos_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\graficos_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|d:\\programacionvisual\\alicacion mdi\\aplicacion_mdi\\ver_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\ver_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\mdiestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\mdiestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\ingreso_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\ingreso_estu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|D:\\ProgramacionVisual\\ALICACION MDI\\aplicacion_mdi\\graficos_estu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{72C9ECB5-FE19-4261-B3FB-FA42DA35B625}|Aplicacion_MDI\\Aplicacion_MDI.csproj|solutionrelative:aplicacion_mdi\\graficos_estu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Graficos_estu.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Graficos_estu.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.cs",
+              "RelativeToolTip": "Aplicacion_MDI\\Graficos_estu.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwFEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:10:21.286Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ver_estu.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Ver_estu.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Ver_estu.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Ver_estu.cs",
+              "RelativeToolTip": "Aplicacion_MDI\\Ver_estu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:33:05.008Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ver_estu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Ver_estu.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Ver_estu.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Ver_estu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Aplicacion_MDI\\Ver_estu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:09:13.952Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Graficos_estu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Graficos_estu.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Aplicacion_MDI\\Graficos_estu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T03:02:22.277Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Form1.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Form1.cs",
+              "RelativeToolTip": "Aplicacion_MDI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:05:47.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Form1.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Aplicacion_MDI\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T01:48:58.974Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MDIEstudiantes.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\MDIEstudiantes.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\MDIEstudiantes.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\MDIEstudiantes.cs",
+              "RelativeToolTip": "Aplicacion_MDI\\MDIEstudiantes.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:23:04.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ingreso_Estu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Ingreso_Estu.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Ingreso_Estu.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\apicacio.mdi\\Aplicacion_MDI\\Ingreso_Estu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T01:56:53.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Program.cs",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Program.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Program.cs",
+              "RelativeToolTip": "Aplicacion_MDI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:19:55.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Graficos_estu.resx",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.resx",
+              "RelativeDocumentMoniker": "Aplicacion_MDI\\Graficos_estu.resx",
+              "ToolTip": "D:\\ProgramacionVisual\\ALICACION MDI\\Aplicacion_MDI\\Graficos_estu.resx",
+              "RelativeToolTip": "Aplicacion_MDI\\Graficos_estu.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-06T04:12:34.343Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

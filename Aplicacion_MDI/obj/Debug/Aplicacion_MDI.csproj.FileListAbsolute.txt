@@ -1,0 +1,42 @@
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe.config
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.pdb
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.AssemblyReference.cache
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.MDI_PADRE.resources
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Graficos_estu.resources
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ingreso_Estu.resources
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Properties.Resources.resources
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ver_estu.resources
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.GenerateResource.cache
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.CoreCompileInputs.cache
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.pdb
+C:\Users\Joeymir\source\repos\Aplicacion_MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe.config
+D:\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe.config
+D:\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe
+D:\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.pdb
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.AssemblyReference.cache
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe.config
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.MDI_PADRE.resources
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Graficos_estu.resources
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ingreso_Estu.resources
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Properties.Resources.resources
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ver_estu.resources
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.GenerateResource.cache
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.CoreCompileInputs.cache
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe
+D:\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.pdb
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe.config
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.exe
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\bin\Debug\Aplicacion_MDI.pdb
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.AssemblyReference.cache
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe.config
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.MDI_PADRE.resources
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Graficos_estu.resources
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ingreso_Estu.resources
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Properties.Resources.resources
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.Ver_estu.resources
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.GenerateResource.cache
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.csproj.CoreCompileInputs.cache
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.exe
+D:\ProgramacionVisual\ALICACION MDI\Aplicacion_MDI\obj\Debug\Aplicacion_MDI.pdb
